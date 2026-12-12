@@ -20,5 +20,6 @@ Trained in architecture. Now studying **MS Information Studies at UT Austin**. C
 
 ---
 
-**Projects & activity ↓**  
+**Projects & activity ↓**
+
 Explore my pinned projects and what I've been building below.
